@@ -1,0 +1,306 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:icd11-1A01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A01",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A01", "display": "Intestinal infection due to other Vibrio" }], "text": "Intestinal infection due to other Vibrio" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Vibrio species intestinal infection; symptoms typically include watery diarrhoea, vomiting, abdominal cramps, and dehydration." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A01", "display": "NAMASTE placeholder for 1A01" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A01" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:1]{index=1}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A05",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A05",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A05", "display": "Bacterial foodborne intoxication (example)" }], "text": "Bacterial foodborne intoxication (example)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute onset of nausea, vomiting and diarrhoea after ingestion of contaminated food; may include cramps and fever depending on pathogen/toxin." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A05", "display": "NAMASTE placeholder for 1A05" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A05" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:2]{index=2}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A06",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A06",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A06", "display": "Salmonella intestinal infections (example)" }], "text": "Salmonella intestinal infections (example)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Typical presentation: diarrhoea (may be bloody), fever, abdominal cramps, nausea; severity varies by serotype and host factors." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A06", "display": "NAMASTE placeholder for 1A06" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A06" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:3]{index=3}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A08",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A08",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A08", "display": "Campylobacter intestinal infection" }], "text": "Campylobacter intestinal infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Often presents with bloody or watery diarrhoea, abdominal pain, fever, and sometimes vomiting; common foodborne cause." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A08", "display": "NAMASTE placeholder for 1A08" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A08" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:4]{index=4}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A09",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A09",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A09", "display": "Bacterial intestinal infection, unspecified" }], "text": "Bacterial intestinal infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Intestinal infection with bacterial aetiology not further specified; symptoms may include diarrhoea, abdominal pain, vomiting, fever." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A09", "display": "NAMASTE placeholder for 1A09" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A09" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:5]{index=5}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A10",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A10",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A10", "display": "Bacterial foodborne intoxication group (example)" }], "text": "Bacterial foodborne intoxication group (example)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Grouped foodborne intoxications cause acute nausea, vomiting, abdominal cramps and diarrhoea; toxin-mediated rather than invasive infection." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A10", "display": "NAMASTE placeholder for 1A10" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A10" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:6]{index=6}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A20",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A20",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A20", "display": "Viral gastroenteritis group (example)" }], "text": "Viral gastroenteritis group (example)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Viral agents (e.g., rotavirus, norovirus) cause acute vomiting and watery diarrhoea; often self-limiting but can cause severe dehydration in infants." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A20", "display": "NAMASTE placeholder for 1A20" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A20" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:7]{index=7}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A22",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A22-2",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A22", "display": "Gastroenteritis due to Rotavirus" }], "text": "Gastroenteritis due to Rotavirus" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute onset vomiting, watery diarrhoea and abdominal pain; commonly affects young children; confirmation by stool testing." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A22", "display": "NAMASTE placeholder for 1A22" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A22" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:8]{index=8}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A32",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A32",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A32", "display": "Cryptosporidiosis" }], "text": "Cryptosporidiosis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection by Cryptosporidium causing watery diarrhoea, abdominal pain, nausea; transmitted faecal-oral, often waterborne; can be severe in immunocompromised." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A32", "display": "NAMASTE placeholder for 1A32" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A32" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:9]{index=9}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A33",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A33",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A33", "display": "Cystoisosporiasis (Isopora/Isospora)" }], "text": "Cystoisosporiasis (Isopora/Isospora)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Protozoal infection causing watery diarrhoea, fever, abdominal pain, nausea; faecal-oral transmission; confirmed by stool microscopy." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A33", "display": "NAMASTE placeholder for 1A33" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A33" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:10]{index=10}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A34",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A34",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A34", "display": "Sarcocystosis" }], "text": "Sarcocystosis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection by Sarcocystis spp.; clinical features vary (may be asymptomatic or include gastrointestinal or muscular symptoms)." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A34", "display": "NAMASTE placeholder for 1A34" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A34" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:11]{index=11}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A35",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A35",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A35", "display": "Blastocystosis" }], "text": "Blastocystosis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection by Blastocystis spp.; may present with diarrhoea, abdominal pain, or be asymptomatic; transmitted faecal-oral." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A35", "display": "NAMASTE placeholder for 1A35" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A35" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:12]{index=12}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A36.00",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A36.00",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A36.00", "display": "Acute amoebiasis" }], "text": "Acute amoebiasis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Entamoeba histolytica infection presenting with fever, abdominal pain, tenesmus and bloody diarrhoea; may cause extraintestinal abscesses." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A36.00", "display": "NAMASTE placeholder for 1A36.00" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A36.00" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:13]{index=13}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A36.10",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A36.10",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A36.10", "display": "Amoebic liver abscess" }], "text": "Amoebic liver abscess" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Extraintestinal complication of Entamoeba histolytica causing hepatic abscess; presents with fever, right upper quadrant pain and hepatomegaly." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A36.10", "display": "NAMASTE placeholder for 1A36.10" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A36.10" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:14]{index=14}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A36.11",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A36.11",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A36.11", "display": "Amoebic lung abscess" }], "text": "Amoebic lung abscess" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Pulmonary complication of amoebiasis; may present with cough, fever, chest pain and imaging evidence of lung abscess." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A36.11", "display": "NAMASTE placeholder for 1A36.11" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A36.11" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:15]{index=15}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A36.12",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A36.12",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A36.12", "display": "Cutaneous amoebiasis" }], "text": "Cutaneous amoebiasis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Skin infection due to Entamoeba spp.; presents with ulcerative or inflammatory skin lesions depending on site." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A36.12", "display": "NAMASTE placeholder for 1A36.12" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A36.12" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:16]{index=16}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A40.0",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A40.0",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A40.0", "display": "Gastroenteritis or colitis without specification of origin" }], "text": "Gastroenteritis or colitis without specification of origin" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Gastroenteritis/colitis where the infectious agent is not specified; symptoms include diarrhoea, abdominal pain, vomiting and possibly fever." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A40.0", "display": "NAMASTE placeholder for 1A40.0" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A40.0" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:17]{index=17}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A60",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A60",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A60", "display": "Congenital syphilis" }], "text": "Congenital syphilis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "In utero Treponema pallidum infection; may present with prematurity, hepatosplenomegaly, skin lesions, bone changes depending on stage." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A60", "display": "NAMASTE placeholder for 1A60" }], "text": "Suggested NAMASTE mapping: NAMASTE-1A60" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:18]{index=18}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1D20",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1D20",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1D20", "display": "Dengue without warning signs" }], "text": "Dengue without warning signs" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Dengue infection usually with fever, aches, rash and sometimes nausea; warning signs include abdominal pain, mucosal bleeding and rapid drop in platelets." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1D20", "display": "NAMASTE placeholder for 1D20" }], "text": "Suggested NAMASTE mapping: NAMASTE-1D20" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:19]{index=19}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1D22",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1D22",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1D22", "display": "Severe dengue" }], "text": "Severe dengue" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Severe dengue characterized by plasma leakage leading to shock, severe bleeding or severe organ involvement; may require urgent supportive care." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1D22", "display": "NAMASTE placeholder for 1D22" }], "text": "Suggested NAMASTE mapping: NAMASTE-1D22" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:20]{index=20}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1G40-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1G40-2",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1G40", "display": "Sepsis without septic shock" }], "text": "Sepsis without septic shock" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Life-threatening organ dysfunction from dysregulated host response to infection; presentations include fever or hypothermia, tachycardia, hypotension, altered mental status and organ dysfunction." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1G40-2", "display": "NAMASTE placeholder for 1G40" }], "text": "Suggested NAMASTE mapping: NAMASTE-1G40-2" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:21]{index=21}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1G41",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1G41",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1G41", "display": "Sepsis with septic shock" }], "text": "Sepsis with septic shock" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Septic shock: sepsis plus profound circulatory, cellular and metabolic abnormalities leading to markedly increased mortality; urgent resuscitation required." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1G41", "display": "NAMASTE placeholder for 1G41" }], "text": "Suggested NAMASTE mapping: NAMASTE-1G41" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:22]{index=22}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1G60.0",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1G60.0",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1G60.0", "display": "Mycetoma of unknown or unspecified type" }], "text": "Mycetoma of unknown or unspecified type" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Chronic destructive infection of skin, subcutaneous tissue and bone, commonly affecting foot; may be fungal (eumycetoma) or bacterial (actinomycetoma)." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1G60.0", "display": "NAMASTE placeholder for 1G60.0" }], "text": "Suggested NAMASTE mapping: NAMASTE-1G60.0" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:23]{index=23}" }] }
+      }
+    }
+
+  ]
+}
+  

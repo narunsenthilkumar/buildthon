@@ -1,0 +1,631 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:icd11-1X01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X01",
+        "code": {
+          "coding": [
+            {
+              "system": "http://id.who.int/icd/release/11",
+              "code": "1X01",
+              "display": "Listeriosis"
+            }
+          ],
+          "text": "Listeriosis"
+        },
+        "clinicalStatus": {
+          "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }]
+        },
+        "note": [{ "text": "Infection by Listeria monocytogenes: fever, muscle aches, gastrointestinal symptoms; can cause meningitis or sepsis in neonates and immunocompromised." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X01", "display": "NAMASTE placeholder for 1X01" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1X01"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X02",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1X02", "display": "Yersiniosis" }
+          ],
+          "text": "Yersiniosis"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection with Yersinia species: fever, abdominal pain (may mimic appendicitis), diarrhoea; transmitted via contaminated food or animals." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X02", "display": "NAMASTE placeholder for 1X02" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X02" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X03",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X03",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X03", "display": "Listeria meningitis" }], "text": "Listeria meningitis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Meningitis due to Listeria: fever, headache, neck stiffness, altered consciousness; higher risk in neonates, elderly and immunosuppressed." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X03", "display": "NAMASTE placeholder for 1X03" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X03" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X04",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X04",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X04", "display": "Streptococcal infection, group A" }], "text": "Streptococcal infection, group A" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Group A streptococcus (Streptococcus pyogenes) infections range from pharyngitis and skin infections to invasive disease (necrotizing fasciitis, toxic shock); symptoms depend on site." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X04", "display": "NAMASTE placeholder for 1X04" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X04" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X05",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X05",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X05", "display": "Staphylococcal infection" }], "text": "Staphylococcal infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infections caused by Staphylococcus spp.: skin abscesses, cellulitis, bacteremia, endocarditis; symptoms include localized pain, erythema, fever." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X05", "display": "NAMASTE placeholder for 1X05" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X05" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X06",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X06",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X06", "display": "Listeria septicemia" }], "text": "Listeria septicemia" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Bloodstream infection by Listeria: fever, chills, hypotension and organ dysfunction in severe cases; higher risk in neonates and immunocompromised." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X06", "display": "NAMASTE placeholder for 1X06" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X06" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X07",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X07",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X07", "display": "Hendra virus infection" }], "text": "Hendra virus infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Rare zoonotic paramyxovirus infection: fever, respiratory and neurological features; severe cases may progress to encephalitis." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X07", "display": "NAMASTE placeholder for 1X07" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X07" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X08",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X08",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X08", "display": "Nipah virus infection" }], "text": "Nipah virus infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Severe zoonotic paramyxovirus infection: fever, encephalitis, respiratory symptoms; high case-fatality in outbreaks." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X08", "display": "NAMASTE placeholder for 1X08" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X08" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X09",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X09",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X09", "display": "Hepatitis E" }], "text": "Hepatitis E" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "HEV infection: acute viral hepatitis with jaundice, anorexia and malaise; severe disease in pregnant women may occur." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X09", "display": "NAMASTE placeholder for 1X09" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X09" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X10",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X10",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X10", "display": "Epstein-Barr virus infection (acute)" }], "text": "Epstein-Barr virus infection (acute)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "EBV primary infection: fever, sore throat, lymphadenopathy, fatigue; may cause hepatosplenomegaly." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X10", "display": "NAMASTE placeholder for 1X10" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X10" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X11",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X11",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X11", "display": "Varicella (Chickenpox)" }], "text": "Varicella (Chickenpox)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Primary varicella-zoster virus infection: fever and pruritic vesicular rash in crops; complications include pneumonia or encephalitis in risk groups." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X11", "display": "NAMASTE placeholder for 1X11" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X11" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X12",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X12",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X12", "display": "Herpes simplex virus infection" }], "text": "Herpes simplex virus infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "HSV-1/2 infections: mucocutaneous vesicular lesions (oral or genital), possible encephalitis in severe cases; symptoms include pain, grouped vesicles and systemic signs." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X12", "display": "NAMASTE placeholder for 1X12" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X12" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X13",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X13",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X13", "display": "Measles" }], "text": "Measles" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Rubeola virus infection: high fever, cough, coryza, conjunctivitis, Koplik spots and characteristic maculopapular rash; complications include pneumonia and encephalitis." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X13", "display": "NAMASTE placeholder for 1X13" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X13" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X14",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X14",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X14", "display": "Mumps" }], "text": "Mumps" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Paramyxovirus infection causing parotitis, fever and myalgia; complications may include orchitis, meningitis or pancreatitis." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X14", "display": "NAMASTE placeholder for 1X14" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X14" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X15",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X15",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X15", "display": "Rubella (German measles)" }], "text": "Rubella (German measles)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Rubella virus infection: mild fever and rash; congenital rubella syndrome causes serious fetal anomalies when infection occurs during pregnancy." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X15", "display": "NAMASTE placeholder for 1X15" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X15" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X16",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X16",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X16", "display": "Poliomyelitis" }], "text": "Poliomyelitis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Paralytic poliovirus infection: fever followed by acute flaccid paralysis and possible respiratory compromise." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X16", "display": "NAMASTE placeholder for 1X16" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X16" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X17",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X17",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X17", "display": "Parasitic intestinal infection, other" }], "text": "Parasitic intestinal infection, other" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Other parasitic enteric infections: diarrhoea, abdominal pain and nausea; diagnosis by stool testing." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X17", "display": "NAMASTE placeholder for 1X17" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X17" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X18",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X18",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X18", "display": "Severe bacterial pneumonia" }], "text": "Severe bacterial pneumonia" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Lobar or bronchopneumonia often presenting with fever, productive cough, pleuritic chest pain and dyspnea; may progress to respiratory failure." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X18", "display": "NAMASTE placeholder for 1X18" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X18" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X19",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X19",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X19", "display": "Chronic infectious sequelae (example)" }], "text": "Chronic infectious sequelae (example)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Long-term complications following infection (e.g., post-infectious arthritis, chronic fatigue) with variable symptoms." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X19", "display": "NAMASTE placeholder for 1X19" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X19" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X20",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X20",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X20", "display": "Post-infectious Guillain–Barré syndrome" }], "text": "Post-infectious Guillain–Barré syndrome" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute immune-mediated polyneuropathy often seen after infections: ascending weakness, paresthesia, reduced reflexes; may require ICU support." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X20", "display": "NAMASTE placeholder for 1X20" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X20" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X21",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X21",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X21", "display": "Reactive arthritis (post-infectious)" }], "text": "Reactive arthritis (post-infectious)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Autoimmune joint inflammation triggered by prior infection: joint pain, enthesitis and sometimes conjunctivitis/urethritis." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X21", "display": "NAMASTE placeholder for 1X21" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X21" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X22",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X22",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X22", "display": "Post-infectious bronchiolitis obliterans" }], "text": "Post-infectious bronchiolitis obliterans" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Chronic small-airway obstruction that can follow severe respiratory infection: persistent cough, wheeze and exercise intolerance." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X22", "display": "NAMASTE placeholder for 1X22" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X22" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X23",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X23",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X23", "display": "Post-infectious chronic fatigue syndrome (example)" }], "text": "Post-infectious chronic fatigue syndrome (example)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Persistent fatigue and reduced function following infection; multi-system symptoms commonly reported." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X23", "display": "NAMASTE placeholder for 1X23" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X23" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X24",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X24",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X24", "display": "Chronic osteomyelitis of infectious origin" }], "text": "Chronic osteomyelitis of infectious origin" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Longstanding bone infection: local pain, swelling, possible draining sinus; systemic signs may be mild." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X24", "display": "NAMASTE placeholder for 1X24" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X24" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X25",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X25",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X25", "display": "Infective endocarditis" }], "text": "Infective endocarditis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection of heart valves or endocardial surface: fever, new murmur, embolic phenomena; blood cultures and echocardiography key to diagnosis." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X25", "display": "NAMASTE placeholder for 1X25" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X25" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X26",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X26",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X26", "display": "Cat-scratch disease (Bartonella henselae)" }], "text": "Cat-scratch disease (Bartonella henselae)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Regional lymphadenopathy following cat scratch/bite; fever and malaise may be present; usually self-limited." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X26", "display": "NAMASTE placeholder for 1X26" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X26" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X27",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X27",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X27", "display": "Hemorrhagic fever with renal syndrome (Hantavirus)" }], "text": "Hemorrhagic fever with renal syndrome (Hantavirus)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Hantavirus infection presenting with fever, hemorrhage and renal impairment in severe cases; transmitted by rodent excreta." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X27", "display": "NAMASTE placeholder for 1X27" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X27" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X28",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X28",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X28", "display": "Severe arboviral encephalitis" }], "text": "Severe arboviral encephalitis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Encephalitis caused by arthropod-borne viruses (e.g., Japanese encephalitis, West Nile): fever, headache, confusion, focal deficits and seizures." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X28", "display": "NAMASTE placeholder for 1X28" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X28" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X29",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X29",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X29", "display": "Severe fungal infection (invasive)" }], "text": "Severe fungal infection (invasive)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Invasive mycoses (e.g., candidemia, invasive aspergillosis): fever, organ-specific signs; common in immunocompromised patients." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X29", "display": "NAMASTE placeholder for 1X29" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X29" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X30",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X30",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X30", "display": "Systemic fungal infection, unspecified" }], "text": "Systemic fungal infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Disseminated fungal disease without specific organism identification: fever, organ dysfunction; diagnosis by culture or histology." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X30", "display": "NAMASTE placeholder for 1X30" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X30" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X31",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X31",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X31", "display": "Opportunistic infection, unspecified" }], "text": "Opportunistic infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infections occurring in immunocompromised hosts (e.g., fungal, viral, mycobacterial); presentation varies by pathogen and site." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X31", "display": "NAMASTE placeholder for 1X31" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X31" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X32",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X32",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X32", "display": "Bloodstream infection, unspecified" }], "text": "Bloodstream infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Bacteremia or fungemia without specified source: fever, chills, possible hypotension; requires blood cultures and targeted therapy." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X32", "display": "NAMASTE placeholder for 1X32" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X32" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X33",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X33",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X33", "display": "Catheter-related bloodstream infection" }], "text": "Catheter-related bloodstream infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection related to intravascular catheter: fever, erythema at insertion site, positive blood cultures; management includes source control." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X33", "display": "NAMASTE placeholder for 1X33" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X33" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X34",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X34",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X34", "display": "Surgical site infection" }], "text": "Surgical site infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infectious complication at operative site: pain, purulent drainage, erythema, fever; timing varies by type (superficial, deep or organ/space)." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X34", "display": "NAMASTE placeholder for 1X34" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X34" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X35",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X35",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X35", "display": "Device-associated infection, unspecified" }], "text": "Device-associated infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection associated with implanted or indwelling devices (e.g., prostheses, catheters): local and systemic signs depend on device and site." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X35", "display": "NAMASTE placeholder for 1X35" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X35" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X36",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X36",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X36", "display": "Zoonotic bacterial infection, unspecified" }], "text": "Zoonotic bacterial infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Bacterial infection acquired from animals with variable clinical features depending on organism and route of exposure." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X36", "display": "NAMASTE placeholder for 1X36" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X36" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X37",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X37",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X37", "display": "Foodborne parasitic infection" }], "text": "Foodborne parasitic infection" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Parasites acquired from contaminated food (e.g., tapeworms, some trematodes): GI symptoms, weight loss, and organ-specific signs in some cases." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X37", "display": "NAMASTE placeholder for 1X37" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X37" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X38",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X38",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X38", "display": "Waterborne bacterial disease (unspecified)" }], "text": "Waterborne bacterial disease (unspecified)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Bacterial illnesses transmitted by contaminated water: diarrhoea, vomiting, and abdominal cramps; may cause outbreaks." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X38", "display": "NAMASTE placeholder for 1X38" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X38" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X39",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X39",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X39", "display": "Zoonotic viral infection, unspecified" }], "text": "Zoonotic viral infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Viral infections transmitted from animals: clinical features range from mild febrile illness to severe encephalitis or hemorrhagic disease depending on virus." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X39", "display": "NAMASTE placeholder for 1X39" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X39" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X40",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X40",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X40", "display": "Infectious conjunctivitis" }], "text": "Infectious conjunctivitis" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Conjunctival infection due to bacteria or viruses: red eye, discharge, foreign-body sensation; often contagious." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X40", "display": "NAMASTE placeholder for 1X40" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X40" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X41",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X41",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X41", "display": "Otitis media, acute (infective)" }], "text": "Otitis media, acute (infective)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute middle ear infection: ear pain, fever, hearing impairment; common in children and often follows upper respiratory infection." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X41", "display": "NAMASTE placeholder for 1X41" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X41" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X42",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X42",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X42", "display": "Sinusitis, acute infective" }], "text": "Sinusitis, acute infective" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute rhinosinusitis with bacterial or viral origin: nasal congestion, facial pain/pressure, purulent nasal discharge, reduced smell." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X42", "display": "NAMASTE placeholder for 1X42" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X42" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X43",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X43",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X43", "display": "Skin and soft tissue infection, acute" }], "text": "Skin and soft tissue infection, acute" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Includes cellulitis, abscesses or erysipelas: localized pain, warmth, erythema, swelling and possible fever." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X43", "display": "NAMASTE placeholder for 1X43" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X43" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X44",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X44",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X44", "display": "Bacterial skin infection, unspecified" }], "text": "Bacterial skin infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Nonspecific bacterial infection of skin: erythema, tenderness, purulence possible; requires local care and sometimes antibiotics." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X44", "display": "NAMASTE placeholder for 1X44" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X44" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X45",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X45",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X45", "display": "Dental infection (odontogenic)" }], "text": "Dental infection (odontogenic)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infections originating from teeth or supporting structures: toothache, swelling, possible fever and trismus in severe cases." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X45", "display": "NAMASTE placeholder for 1X45" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X45" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X46",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X46",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X46", "display": "Pyelonephritis (infective)" }], "text": "Pyelonephritis (infective)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Ascending bacterial infection of the kidney: fever, flank pain, dysuria and urinary frequency; may cause sepsis in severe cases." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X46", "display": "NAMASTE placeholder for 1X46" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X46" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X47",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X47",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X47", "display": "Urinary tract infection, unspecified" }], "text": "Urinary tract infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Lower or upper urinary tract infection: dysuria, frequency, suprapubic pain and possible fever." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X47", "display": "NAMASTE placeholder for 1X47" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X47" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X48",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X48",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X48", "display": "Sexually transmitted infection, unspecified" }], "text": "Sexually transmitted infection, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infections transmitted sexually (e.g., chlamydia, gonorrhoea, syphilis) with variable symptoms: discharge, ulceration, pelvic pain or asymptomatic carriage." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X48", "display": "NAMASTE placeholder for 1X48" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X48" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X49",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X49",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X49", "display": "Pelvic inflammatory disease (infective)" }], "text": "Pelvic inflammatory disease (infective)" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Infection of upper female genital tract: lower abdominal pain, cervical motion tenderness, fever and abnormal vaginal discharge; may lead to infertility if untreated." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X49", "display": "NAMASTE placeholder for 1X49" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X49" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:icd11-1X50",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1X50",
+        "code": { "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1X50", "display": "Infectious diarrhea, unspecified" }], "text": "Infectious diarrhea, unspecified" },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute diarrhoeal illness of infectious origin not further specified: watery or bloody stools, abdominal cramps and possible fever; confirm by stool testing when required." }],
+        "extension": [{ "url": "https://example.org/fhir/StructureDefinition/namaste-mapping", "valueCodeableConcept": { "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1X50", "display": "NAMASTE placeholder for 1X50" }], "text": "Suggested NAMASTE mapping: NAMASTE-1X50" } }],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    }
+  ]
+}
+    

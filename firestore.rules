@@ -1,0 +1,186 @@
+/**
+ * @fileoverview Firestore Security Rules for AyusLink EMR System
+ *
+ * Core Philosophy:
+ * This ruleset enforces a hybrid security model, blending public read access for terminology codes with strict user-ownership and role-based access for patient data and audit logs.
+ *
+ * Data Structure:
+ * - Terminology codes (NAMASTE, WHO, ICD-11) are stored in top-level collections and are publicly readable.
+ * - Patient data and problem list entries are nested under `/patients/{patientId}`, enforcing ownership.
+ * - User roles are stored in `/users/{userId}` documents for role-based access control.
+ * - Audit logs are stored in a top-level collection, accessible only to administrators.
+ *
+ * Key Security Decisions:
+ * - Terminology code collections are publicly readable to facilitate data integration.
+ * - Patient data is strictly controlled, allowing access only to the patient and authorized clinicians.
+ * - User listing is disallowed for privacy.
+ * - Audit logs are restricted to administrators for security and compliance.
+ * - The default security posture for ambiguous relationships is strict denial.
+ *
+ * Denormalization for Authorization:
+ * - The `FhirProblemListEntry` includes a denormalized `patientId` to allow rules on the entry itself to verify ownership without requiring a separate `get()` on the parent `patient` document.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /**
+     * @description Allows public read access to NAMASTE codes, with restricted write access.
+     * @path /namasteCodes/{namasteCodeId}
+     * @allow get, list: Everyone can read NAMASTE codes.
+     * @deny create, update, delete: No one can create, update, or delete NAMASTE codes without specific authorization (e.g., admin role).
+     * @principle Allows public read access for terminology codes, with restricted write access for data integrity.
+     */
+    match /namasteCodes/{namasteCodeId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    /**
+     * @description Allows public read access to WHO International Terminologies of Ayurveda codes, with restricted write access.
+     * @path /whoInternationalTerminologies/{whoInternationalTerminologyId}
+     * @allow get, list: Everyone can read WHO International Terminologies of Ayurveda codes.
+     * @deny create, update, delete: No one can create, update, or delete WHO International Terminologies of Ayurveda codes without specific authorization (e.g., admin role).
+     * @principle Allows public read access for terminology codes, with restricted write access for data integrity.
+     */
+    match /whoInternationalTerminologies/{whoInternationalTerminologyId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    /**
+     * @description Allows public read access to ICD-11 TM2 codes, with restricted write access.
+     * @path /icd11Tm2Codes/{icd11Tm2CodeId}
+     * @allow get, list: Everyone can read ICD-11 TM2 codes.
+     * @deny create, update, delete: No one can create, update, or delete ICD-11 TM2 codes without specific authorization (e.g., admin role).
+     * @principle Allows public read access for terminology codes, with restricted write access for data integrity.
+     */
+    match /icd11Tm2Codes/{icd11Tm2CodeId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    /**
+     * @description Allows public read access to ICD-11 Biomedicine codes, with restricted write access.
+     * @path /icd11BiomedicineCodes/{icd11BiomedicineCodeId}
+     * @allow get, list: Everyone can read ICD-11 Biomedicine codes.
+     * @deny create, update, delete: No one can create, update, or delete ICD-11 Biomedicine codes without specific authorization (e.g., admin role).
+     * @principle Allows public read access for terminology codes, with restricted write access for data integrity.
+     */
+    match /icd11BiomedicineCodes/{icd11BiomedicineCodeId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    /**
+     * @description Manages access to patient data. Allows the patient to read and write their own data.
+     * @path /patients/{patientId}
+     * @allow get: A user with UID 'user_abc' can read the document if the `patientId` matches their UID.
+     * @allow list: A user with UID 'user_abc' can list the documents if the `patientId` matches their UID.
+     * @allow create: A user with UID 'user_abc' can create a document if the `patientId` matches their UID.
+     * @allow update: A user with UID 'user_abc' can update the document if the `patientId` matches their UID and the document exists.
+     * @allow delete: A user with UID 'user_abc' can delete the document if the `patientId` matches their UID and the document exists.
+     * @deny get: A user with UID 'user_xyz' cannot read the document if the `patientId` does not match their UID.
+     * @deny create: A user with UID 'user_xyz' cannot create the document if the `patientId` does not match their UID.
+     * @principle Enforces document ownership for reads and writes, restricting access to the owner.
+     */
+    match /patients/{patientId} {
+      allow get: if isSignedIn() && isOwner(patientId);
+      allow list: if isSignedIn() && isOwner(patientId);
+      allow create: if isSignedIn() && isOwner(patientId);
+      allow update: if isSignedIn() && isExistingOwner(patientId);
+      allow delete: if isSignedIn() && isExistingOwner(patientId);
+    }
+
+    /**
+     * @description Manages access to problem list entries for a specific patient. Allows the patient to read and write their own entries.
+     * @path /patients/{patientId}/problemListEntries/{problemListEntryId}
+     * @allow get: A user with UID 'user_abc' can read the entry if the `patientId` matches their UID.
+     * @allow list: A user with UID 'user_abc' can list entries if the `patientId` matches their UID.
+     * @allow create: A user with UID 'user_abc' can create an entry if the `patientId` matches their UID and the entry's `patientId` field also matches.
+     * @allow update: A user with UID 'user_abc' can update the entry if the `patientId` matches their UID, the entry's `patientId` field remains unchanged, and the document exists.
+     * @allow delete: A user with UID 'user_abc' can delete the entry if the `patientId` matches their UID and the document exists.
+     * @deny create: A user with UID 'user_xyz' cannot create an entry if the `patientId` does not match their UID.
+     * @deny update: A user with UID 'user_xyz' cannot update the entry if the `patientId` does not match their UID.
+     * @principle Enforces document ownership for reads and writes, restricting access to the owner and validating relational integrity.
+     */
+    match /patients/{patientId}/problemListEntries/{problemListEntryId} {
+      allow get: if isSignedIn() && isOwner(patientId);
+      allow list: if isSignedIn() && isOwner(patientId);
+      allow create: if isSignedIn() && request.resource.data.patientId == patientId && request.auth.uid == patientId;
+      allow update: if isSignedIn() && isExistingOwner(patientId) && request.resource.data.patientId == resource.data.patientId;
+      allow delete: if isSignedIn() && isExistingOwner(patientId);
+    }
+
+    /**
+     * @description Manages access to user data. Allows a user to read and write their own data.
+     * @path /users/{userId}
+     * @allow get: A user with UID 'user_abc' can read the document if the `userId` matches their UID.
+     * @allow create: A user with UID 'user_abc' can create the document if the `userId` matches their UID.
+     * @allow update: A user with UID 'user_abc' can update the document if the `userId` matches their UID and the document exists.
+     * @allow delete: No one can delete a user document through the rules.
+     * @deny list: Listing users is not allowed.
+     * @deny create: A user with UID 'user_xyz' cannot create the document if the `userId` does not match their UID.
+     * @principle Enforces document ownership for reads and writes, restricting access to the owner. Disallows user listing for privacy.
+     */
+    match /users/{userId} {
+      allow get: if isSignedIn() && isOwner(userId);
+      allow list: if false;
+      allow create: if isSignedIn() && isOwner(userId) && request.resource.data.id == userId;
+      allow update: if isSignedIn() && isExistingOwner(userId) && request.resource.data.id == resource.data.id;
+      allow delete: if false;
+    }
+
+    /**
+     * @description Manages access to audit logs. Only allows administrators to read and write audit logs.
+     * @path /auditLogs/{auditLogId}
+     * @allow get, list: if isAdmin();
+     * @allow create: if isAdmin();
+     * @allow update: if isAdmin() && resource != null;
+     * @allow delete: if isAdmin() && resource != null;
+     * @principle Restricts access to audit logs to administrators for security and compliance.
+     */
+    match /auditLogs/{auditLogId} {
+      allow get, list: if isAdmin();
+      allow create: if isAdmin();
+      allow update: if isAdmin() && resource != null;
+      allow delete: if isAdmin() && resource != null;
+    }
+
+    // --- Helper functions ---
+
+    /**
+     * @description Checks if the user is signed in.
+     * @return {boolean} True if the user is signed in, false otherwise.
+     */
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    /**
+     * @description Checks if the user is the owner of the document.
+     * @param {string} userId The user ID to compare against the request's authentication UID.
+     * @return {boolean} True if the user is the owner, false otherwise.
+     */
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+     /**
+      * @description Checks if the user is the owner of the existing document.
+      * @param {string} userId The user ID to compare against the request's authentication UID.
+      * @return {boolean} True if the user is the owner and the document exists, false otherwise.
+      */
+    function isExistingOwner(userId) {
+      return isOwner(userId) && resource != null;
+    }
+
+    /**
+     * @description Checks if the user has the 'administrator' role.
+     * @return {boolean} True if the user has the administrator role, false otherwise.
+     */
+    function isAdmin() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'administrator';
+    }
+  }
+}

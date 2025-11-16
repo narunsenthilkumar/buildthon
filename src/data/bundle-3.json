@@ -1,0 +1,293 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:icd11-1A00",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A00",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1A00", "display": "Cholera" }
+          ],
+          "text": "Cholera"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "A life-threatening intestinal infection caused by toxigenic Vibrio cholerae. Symptoms: extreme watery diarrhoea, vomiting, rapid dehydration, hypovolaemic shock, acidosis." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A00", "display": "NAMASTE placeholder for 1A00" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1A00"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:0]{index=0}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A02",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1A02", "display": "Intestinal infections due to Shigella" }
+          ],
+          "text": "Intestinal infections due to Shigella"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute onset small-volume diarrhoea, fever and nausea; may include vomiting, cramps and tenesmus. Transmission: faecal-oral. Confirmation by stool culture." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A02", "display": "NAMASTE placeholder for 1A02" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1A02"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:1]{index=1}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A03.0",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A03.0",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1A03.0", "display": "Enteropathogenic Escherichia coli infection" }
+          ],
+          "text": "Enteropathogenic Escherichia coli infection"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Gastrointestinal infection by EPEC characterised by acute, profuse, watery diarrhoea. Transmission: faecal-oral." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A03.0", "display": "NAMASTE placeholder for 1A03.0" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1A03.0"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:2]{index=2}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A04",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A04",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1A04", "display": "Intestinal infections due to Clostridioides difficile" }
+          ],
+          "text": "Intestinal infections due to Clostridioides difficile"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Colitis with diarrhoea, abdominal pain and fever; often follows disturbance of normal colonic flora (eg after antibiotics). Confirm by stool testing." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A04", "display": "NAMASTE placeholder for 1A04" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1A04"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:3]{index=3}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A07",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A07",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1A07", "display": "Typhoid fever" }
+          ],
+          "text": "Typhoid fever"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Sustained acute fever, weakness, abdominal pain, headache, loss of appetite; sometimes flat rose-coloured spots. Confirm by blood or stool culture." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A07", "display": "NAMASTE placeholder for 1A07" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1A07"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:4]{index=4}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1A22",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1A22",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1A22", "display": "Gastroenteritis due to Rotavirus" }
+          ],
+          "text": "Gastroenteritis due to Rotavirus"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Acute vomiting, non-haemorrhagic diarrhoea and abdominal pain. Common in children; confirm by stool testing." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1A22", "display": "NAMASTE placeholder for 1A22" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1A22"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:5]{index=5}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1B10.0",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1B10.0",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1B10.0", "display": "Respiratory tuberculosis, confirmed" }
+          ],
+          "text": "Respiratory tuberculosis, confirmed"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Progressive or chronic respiratory infection by Mycobacterium tuberculosis complex. Symptoms: chronic cough, sputum production (may be haemorrhagic), weight loss, fever, night sweats." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1B10.0", "display": "NAMASTE placeholder for 1B10.0" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1B10.0"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:6]{index=6}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-1G40",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-1G40",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "1G40", "display": "Sepsis without septic shock" }
+          ],
+          "text": "Sepsis without septic shock"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Life-threatening organ dysfunction caused by dysregulated host response to infection. Signs include fever or hypothermia, tachycardia, hypotension, altered mental state, and other organ dysfunction." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-1G40", "display": "NAMASTE placeholder for 1G40" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-1G40"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:7]{index=7}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:icd11-RA01.0",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "icd11-RA01.0",
+        "code": {
+          "coding": [
+            { "system": "http://id.who.int/icd/release/11", "code": "RA01.0", "display": "COVID-19, virus identified" }
+          ],
+          "text": "COVID-19, virus identified"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "SARS-CoV-2 infection confirmed by laboratory testing. Symptoms vary: fever, cough, shortness of breath, fatigue, anosmia/ageusia, sore throat, myalgia." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/namaste-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "https://example.org/namaste-codes", "code": "NAMASTE-RA01.0", "display": "NAMASTE placeholder for RA01.0" }],
+              "text": "Suggested NAMASTE mapping: NAMASTE-RA01.0"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": ":contentReference[oaicite:8]{index=8}" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:tm-SF70",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "tm-SF70",
+        "code": {
+          "coding": [
+            { "system": "https://example.org/namaste-codes", "code": "SF70", "display": "Spleen qi deficiency pattern (Traditional Medicine)" }
+          ],
+          "text": "Spleen qi deficiency (TM)"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Traditional Medicine pattern: reduced appetite, abdominal distension, loose stool, lethargy, lassitude of limbs, swollen/tooth-marked tongue, weak or soggy pulse." }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/icd11-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A20-1A40", "display": "Suggested ICD-11 GI infection block mapping (example)" }],
+              "text": "Suggested ICD-11 mapping range: 1A20–1A40"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    },
+
+    {
+      "fullUrl": "urn:uuid:namaste-SM7Y",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "namaste-SM7Y",
+        "code": {
+          "coding": [
+            { "system": "https://example.org/namaste-codes", "code": "SM7Y", "display": "Other specified gastro-intestinal disorders (TM)" }
+          ],
+          "text": "SM7Y - Other specified gastro-intestinal disorders (TM)"
+        },
+        "clinicalStatus": { "coding": [{ "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active" }] },
+        "note": [{ "text": "Traditional Medicine description: capture of GI disorders with abdominal pain, diarrhoea, nausea, reduced appetite. (TM module entry.)" }],
+        "extension": [
+          {
+            "url": "https://example.org/fhir/StructureDefinition/icd11-mapping",
+            "valueCodeableConcept": {
+              "coding": [{ "system": "http://id.who.int/icd/release/11", "code": "1A20-1A40", "display": "Suggested ICD-11 GI infection block mapping" }],
+              "text": "Suggested ICD-11 mapping range: 1A20–1A40"
+            }
+          }
+        ],
+        "meta": { "tag": [{ "system": "urn:uuid:uploaded-file-citation", "code": "" }] }
+      }
+    }
+
+  ]
+}
+  

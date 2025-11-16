@@ -1,0 +1,465 @@
+{
+  "entities": {
+    "NamasteCode": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "NamasteCode",
+      "type": "object",
+      "description": "Represents a NAMASTE (National AYUSH Morbidity & Standardized Terminologies Electronic) code.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the NAMASTE code."
+        },
+        "code": {
+          "type": "string",
+          "description": "The NAMASTE code itself."
+        },
+        "term": {
+          "type": "string",
+          "description": "The standardized term associated with the NAMASTE code."
+        },
+        "ayushSystem": {
+          "type": "string",
+          "description": "The AYUSH system to which the code belongs (e.g., Ayurveda, Siddha, Unani)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the NAMASTE code."
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "term",
+        "ayushSystem"
+      ]
+    },
+    "WhoInternationalTerminology": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "WhoInternationalTerminology",
+      "type": "object",
+      "description": "Represents a WHO Standardised International Terminology for Ayurveda code.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the WHO International Terminology code."
+        },
+        "code": {
+          "type": "string",
+          "description": "The WHO International Terminology code itself."
+        },
+        "term": {
+          "type": "string",
+          "description": "The standardized term associated with the code."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the WHO International Terminology code."
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "term"
+      ]
+    },
+    "Icd11Tm2Code": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Icd11Tm2Code",
+      "type": "object",
+      "description": "Represents an ICD-11 Traditional Medicine Module 2 (TM2) code.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the ICD-11 TM2 code."
+        },
+        "code": {
+          "type": "string",
+          "description": "The ICD-11 TM2 code itself."
+        },
+        "term": {
+          "type": "string",
+          "description": "The term associated with the ICD-11 TM2 code."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the ICD-11 TM2 code."
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "term"
+      ]
+    },
+    "Icd11BiomedicineCode": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Icd11BiomedicineCode",
+      "type": "object",
+      "description": "Represents an ICD-11 Biomedicine code.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the ICD-11 Biomedicine code."
+        },
+        "code": {
+          "type": "string",
+          "description": "The ICD-11 Biomedicine code itself."
+        },
+        "term": {
+          "type": "string",
+          "description": "The term associated with the ICD-11 Biomedicine code."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the ICD-11 Biomedicine code."
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "term"
+      ]
+    },
+    "CodeMapping": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CodeMapping",
+      "type": "object",
+      "description": "Represents a mapping between NAMASTE, WHO International Terminologies of Ayurveda and ICD-11 TM2/Biomedicine codes.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the code mapping."
+        },
+        "namasteCodeId": {
+          "type": "string",
+          "description": "Reference to NamasteCode. (Relationship: NamasteCode 1:N CodeMapping)"
+        },
+        "whoInternationalTerminologyId": {
+          "type": "string",
+          "description": "Reference to WhoInternationalTerminology. (Relationship: WhoInternationalTerminology 1:N CodeMapping)"
+        },
+        "icd11Tm2CodeId": {
+          "type": "string",
+          "description": "Reference to Icd11Tm2Code. (Relationship: Icd11Tm2Code 1:N CodeMapping)"
+        },
+        "icd11BiomedicineCodeId": {
+          "type": "string",
+          "description": "Reference to Icd11BiomedicineCode. (Relationship: Icd11BiomedicineCode 1:N CodeMapping)"
+        }
+      },
+      "required": [
+        "id",
+        "namasteCodeId",
+        "icd11Tm2CodeId"
+      ]
+    },
+    "FhirProblemListEntry": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "FhirProblemListEntry",
+      "type": "object",
+      "description": "Represents a FHIR ProblemList entry with associated codes.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the ProblemList entry."
+        },
+        "patientId": {
+          "type": "string",
+          "description": "Reference to Patient. (Relationship: Patient 1:N FhirProblemListEntry)"
+        },
+        "namasteCodeId": {
+          "type": "string",
+          "description": "Reference to NamasteCode. (Relationship: NamasteCode 1:N FhirProblemListEntry)"
+        },
+        "whoInternationalTerminologyId": {
+          "type": "string",
+          "description": "Reference to WhoInternationalTerminology. (Relationship: WhoInternationalTerminology 1:N FhirProblemListEntry)"
+        },
+        "icd11Tm2CodeId": {
+          "type": "string",
+          "description": "Reference to Icd11Tm2Code. (Relationship: Icd11Tm2Code 1:N FhirProblemListEntry)"
+        },
+        "icd11BiomedicineCodeId": {
+          "type": "string",
+          "description": "Reference to Icd11BiomedicineCode. (Relationship: Icd11BiomedicineCode 1:N FhirProblemListEntry)"
+        },
+        "clinicalStatus": {
+          "type": "string",
+          "description": "The clinical status of the condition (e.g., active, inactive, resolved)."
+        },
+        "presentingSymptoms": {
+          "type": "array",
+          "description": "A list of symptoms which the condition presents.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string",
+          "description": "Notes attached to condition."
+        }
+      },
+      "required": [
+        "id",
+        "patientId"
+      ]
+    },
+    "Patient": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Patient",
+      "type": "object",
+      "description": "Represents a patient in the EMR system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the patient."
+        },
+        "abhaId": {
+          "type": "string",
+          "description": "The patient's ABHA (Ayushman Bharat Health Account) ID."
+        },
+        "name": {
+          "type": "string",
+          "description": "The patient's full name."
+        },
+        "dateOfBirth": {
+          "type": "string",
+          "description": "The patient's date of birth.",
+          "format": "date-time"
+        },
+        "gender": {
+          "type": "string",
+          "description": "The patient's gender."
+        },
+        "mobile": {
+          "type": "string",
+          "description": "The patient's mobile phone number."
+        }
+      },
+      "required": [
+        "id",
+        "abhaId",
+        "name"
+      ]
+    },
+    "AuditLog": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "AuditLog",
+      "type": "object",
+      "description": "Represents an audit log entry for tracking actions performed within the system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the audit log entry."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N AuditLog)"
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "The timestamp of the action.",
+          "format": "date-time"
+        },
+        "action": {
+          "type": "string",
+          "description": "The action performed (e.g., 'create', 'update', 'delete', 'translate')."
+        },
+        "resourceType": {
+          "type": "string",
+          "description": "The type of resource affected by the action (e.g., 'NamasteCode', 'CodeMapping')."
+        },
+        "resourceId": {
+          "type": "string",
+          "description": "The ID of the resource affected by the action."
+        },
+        "details": {
+          "type": "string",
+          "description": "Additional details about the action."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "timestamp",
+        "action",
+        "resourceType",
+        "resourceId"
+      ]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the AyusLink system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user."
+        },
+        "abhaId": {
+          "type": "string",
+          "description": "The user's ABHA ID, used for authentication and authorization."
+        },
+        "name": {
+          "type": "string",
+          "description": "The user's full name."
+        },
+        "role": {
+          "type": "string",
+          "description": "The user's role within the system (e.g., 'clinician', 'administrator')."
+        }
+      },
+      "required": [
+        "id",
+        "abhaId",
+        "name",
+        "role"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/namasteCodes/{namasteCodeId}",
+        "definition": {
+          "entityName": "NamasteCode",
+          "schema": {
+            "$ref": "#/backend/entities/NamasteCode"
+          },
+          "description": "Stores NAMASTE codes.  No denormalization required as access is likely public or managed via admin roles.",
+          "params": [
+            {
+              "name": "namasteCodeId",
+              "description": "The unique identifier of the NAMASTE code."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/whoInternationalTerminologies/{whoInternationalTerminologyId}",
+        "definition": {
+          "entityName": "WhoInternationalTerminology",
+          "schema": {
+            "$ref": "#/backend/entities/WhoInternationalTerminology"
+          },
+          "description": "Stores WHO International Terminologies of Ayurveda codes. No denormalization required as access is likely public or managed via admin roles.",
+          "params": [
+            {
+              "name": "whoInternationalTerminologyId",
+              "description": "The unique identifier of the WHO International Terminology code."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/icd11Tm2Codes/{icd11Tm2CodeId}",
+        "definition": {
+          "entityName": "Icd11Tm2Code",
+          "schema": {
+            "$ref": "#/backend/entities/Icd11Tm2Code"
+          },
+          "description": "Stores ICD-11 TM2 codes. No denormalization required as access is likely public or managed via admin roles.",
+          "params": [
+            {
+              "name": "icd11Tm2CodeId",
+              "description": "The unique identifier of the ICD-11 TM2 code."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/icd11BiomedicineCodes/{icd11BiomedicineCodeId}",
+        "definition": {
+          "entityName": "Icd11BiomedicineCode",
+          "schema": {
+            "$ref": "#/backend/entities/Icd11BiomedicineCode"
+          },
+          "description": "Stores ICD-11 Biomedicine codes. No denormalization required as access is likely public or managed via admin roles.",
+          "params": [
+            {
+              "name": "icd11BiomedicineCodeId",
+              "description": "The unique identifier of the ICD-11 Biomedicine code."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/patients/{patientId}",
+        "definition": {
+          "entityName": "Patient",
+          "schema": {
+            "$ref": "#/backend/entities/Patient"
+          },
+          "description": "Stores patient information.  Accessible only to the patient or authorized clinicians. ",
+          "params": [
+            {
+              "name": "patientId",
+              "description": "The unique identifier of the patient."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/patients/{patientId}/problemListEntries/{problemListEntryId}",
+        "definition": {
+          "entityName": "FhirProblemListEntry",
+          "schema": {
+            "$ref": "#/backend/entities/FhirProblemListEntry"
+          },
+          "description": "Stores FHIR ProblemList entries for a specific patient. Access is restricted to the patient or authorized clinicians. The `patientId` is denormalized from the parent `patient` document to enforce Authorization Independence.",
+          "params": [
+            {
+              "name": "patientId",
+              "description": "The unique identifier of the patient."
+            },
+            {
+              "name": "problemListEntryId",
+              "description": "The unique identifier of the ProblemList entry."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user information, including their role. Used for authentication and authorization.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/auditLogs/{auditLogId}",
+        "definition": {
+          "entityName": "AuditLog",
+          "schema": {
+            "$ref": "#/backend/entities/AuditLog"
+          },
+          "description": "Stores audit logs for tracking actions performed within the system. Access is restricted to administrators.",
+          "params": [
+            {
+              "name": "auditLogId",
+              "description": "The unique identifier of the audit log entry."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore data structure is designed to support the integration of NAMASTE, WHO International Terminologies of Ayurveda and ICD-11 codes into a FHIR-compliant EMR system, aligning with India's EHR standards. The structure prioritizes authorization independence and simplifies security rules.  \n\nThe key collections are:\n\n*   `/namasteCodes`: Stores NAMASTE codes.\n*   `/whoInternationalTerminologies`: Stores WHO International Terminologies of Ayurveda codes.\n*   `/icd11Tm2Codes`: Stores ICD-11 TM2 codes.\n*   `/icd11BiomedicineCodes`: Stores ICD-11 Biomedicine codes.\n*   `/patients/{patientId}/problemListEntries`:  Stores FHIR ProblemList entries, with references to the different coding systems. The `patientId` in the path enforces clear ownership.\n*   `/users/{userId}`: Stores user information, including their role.\n*   `/auditLogs`: Stores audit logs, tracking actions performed by users.\n\n**Authorization Independence & Security:**\n\nAuthorization Independence is achieved primarily via path-based ownership (`/patients/{patientId}/problemListEntries`) and leveraging `request.auth.uid` for user authentication. Since the requirements state DBAC (database attribute based control), roles are stored directly in `/users/{userId}` documents.\n\n**QAPs (Rules are not Filters):**\n\n*   The segregation of data into distinct collections (e.g., `/namasteCodes`, `/icd11Tm2Codes`) ensures that list operations can be secured based on the type of data being accessed. For example, listing NAMASTE codes might have different requirements than listing a specific patient's problem list entries.\n*   Path-based ownership (`/patients/{patientId}/problemListEntries`) allows for efficient and secure listing of a patient's problem list entries, as the rules can directly check if `request.auth.uid` matches the `patientId`.\n*   Global roles are managed using dedicated collections (`/users/{userId}`), enabling simple existence-based rules for administrative access."
+  }
+}
